@@ -1,0 +1,10 @@
+.env
+/api
+*.log
+coverage.out
+coverage.html
+bin/
+dist/
+.idea/
+.vscode/
+.DS_Store
